@@ -20,4 +20,4 @@ A **Full-Stack Developer** from Karachi with **4+ years** of experience. I build
 **Frontend:** React · Next.js · Vue.js · Tailwind CSS<br>
 **Data and DevOps:** MySQL · MongoDB · Redis · AWS · Docker · Linux<br>
 **AI and automation:** Claude and OpenAI APIs · Claude Code · n8n · Make · Zapier · GoHighLevel<br>
-**CMS:** WordPress · Shopify
+**CMS:** WordPress · Shopify . Squarespace .  Wix . Craft
