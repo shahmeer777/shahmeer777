@@ -4,7 +4,7 @@
 
 A **Full-Stack Developer** from Karachi with **4+ years** of experience. I build web apps, APIs and automations that turn manual work into fast, reliable software.
 
-⭐ Top Rated on Upwork, 100% Job Success: [View my Upwork profile](https://www.upwork.com/freelancers/~014178b5b010a5912a)<br>
+/*⭐ Top Rated on Upwork, 100% Job Success: [View my Upwork profile](https://www.upwork.com/freelancers/~014178b5b010a5912a)<br>*/
 🤝 [LinkedIn](https://www.linkedin.com/in/shahmeerahmed77) · 📧 [Email](mailto:shahmeersheikh2001@gmail.com)
 
 ## 🚀 What am I working on?
